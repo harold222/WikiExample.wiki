@@ -1,0 +1,1 @@
+> En mi parte del footer de la wiki agregare una cita de la cual revise los ejemplos aplicados en esta wiki: [markdown.es](https://markdown.es/sintaxis-markdown/)
